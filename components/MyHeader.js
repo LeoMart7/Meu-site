@@ -7,23 +7,6 @@ class MyHeader extends HTMLElement {
 
         shadow.innerHTML = `
             <style>
-                html body {
-                    padding: 0px;
-                    margin: 0px;
-                    padding-top: 150px;
-                    font-size: 18px;
-
-                    color: white;
-                    background-color: #111;
-
-                }
-
-                main {
-                    padding: 40px;
-                    padding-top: 20px;
-                    margin: 0px;
-                }
-
                 a {
                     text-decoration: none;
                     color: white;
@@ -133,7 +116,7 @@ class MyHeader extends HTMLElement {
             <div id="headerMain">
 
             <div class="titleMain">
-                <div> TRAINING_WEB <span id="digitBar">|</span> </div>
+                <div> L. B. M. Tech - WEB <span id="digitBar">|</span> </div>
             </div>
 
                 <nav id="menuBar">
